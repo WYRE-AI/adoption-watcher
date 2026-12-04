@@ -1,169 +1,169 @@
 {
   "conduit": {
     "active_orgs": {
-      "count": 55,
+      "count": 56,
       "orgs": [
         {
           "org_id": "EBLO0ehnXhN7JxxZzpZ4A",
           "org_name": "ZetaOne",
           "plan": "conduit",
-          "tool_calls": 2031579
+          "tool_calls": 2065932
         },
         {
           "org_id": "L-Fk69VfrntBjgVxOvWJX",
           "org_name": "WYRE Technology",
           "plan": "conduit",
-          "tool_calls": 333229
+          "tool_calls": 333031
         },
         {
           "org_id": "j8VgkefyBt6Qi47I0QDvS",
           "org_name": "Aligned Technology Partners",
           "plan": "conduit",
-          "tool_calls": 97469
+          "tool_calls": 98699
         },
         {
           "org_id": "8Cu12Wl9p2s-ypYTnXGxJ",
           "org_name": "Stu Ian",
           "plan": "conduit",
-          "tool_calls": 67278
+          "tool_calls": 69004
         },
         {
           "org_id": "W0ETvPAiirjOFvqLDAXtI",
           "org_name": "Byte Time",
           "plan": "conduit",
-          "tool_calls": 28373
+          "tool_calls": 28456
         },
         {
           "org_id": "PMUa4ayGhHPChNfXqk9Y4",
           "org_name": "One2call Ops",
           "plan": "conduit",
-          "tool_calls": 25782
+          "tool_calls": 26855
         },
         {
           "org_id": "mYRJKLjH-O0LwrClIqOwf",
           "org_name": "EpiOn",
           "plan": "conduit",
-          "tool_calls": 20836
+          "tool_calls": 20804
         },
         {
           "org_id": "WJojMeQHgqm4nMF9BzonM",
           "org_name": "AIS",
           "plan": "trial",
-          "tool_calls": 14286
+          "tool_calls": 14301
         },
         {
           "org_id": "l3r8NLnKt7IIkB-6QLfsT",
           "org_name": "ITernal Networks",
           "plan": "conduit",
-          "tool_calls": 13028
+          "tool_calls": 13416
         },
         {
           "org_id": "gTZdOMf8clFS80w-FYrC2",
           "org_name": "West Michigan Tech Services",
           "plan": "conduit",
-          "tool_calls": 12523
+          "tool_calls": 12587
         },
         {
           "org_id": "eyqJwhchuZBSAaaT0rdku",
           "org_name": "Rural Solutions",
           "plan": "conduit",
-          "tool_calls": 10839
+          "tool_calls": 11022
         },
         {
           "org_id": "z-OZ0R33cd_oijSgt6IcE",
           "org_name": "Computerwild",
           "plan": "conduit",
-          "tool_calls": 7660
-        },
-        {
-          "org_id": "ynYMP4_HHOB-PAL-yAUJm",
-          "org_name": "Adept Networks",
-          "plan": "conduit",
-          "tool_calls": 7167
+          "tool_calls": 8264
         },
         {
           "org_id": "PwI0doEcrJQrwxVc0eZio",
           "org_name": "Onsite Logic / Secure Unions",
           "plan": "conduit",
-          "tool_calls": 7095
-        },
-        {
-          "org_id": "uK2C1vl1eSm9Xbxja4e_n",
-          "org_name": "Net3 IT, LLC",
-          "plan": "conduit",
-          "tool_calls": 6975
+          "tool_calls": 7610
         },
         {
           "org_id": "KrpGgpke48hBJb79vhi0f",
           "org_name": "Zouling Technologies",
           "plan": "conduit",
-          "tool_calls": 6901
+          "tool_calls": 7240
+        },
+        {
+          "org_id": "ynYMP4_HHOB-PAL-yAUJm",
+          "org_name": "Adept Networks",
+          "plan": "conduit",
+          "tool_calls": 7203
         },
         {
           "org_id": "XPUPiBYXnQtkrNPLSYtdu",
           "org_name": "CMIT Solutions of Philadelphia",
           "plan": "conduit",
-          "tool_calls": 6830
+          "tool_calls": 7171
         },
         {
-          "org_id": "PyQLP-fV8im2dhxxhCD11",
-          "org_name": "Vantage Networks",
+          "org_id": "uK2C1vl1eSm9Xbxja4e_n",
+          "org_name": "Net3 IT, LLC",
           "plan": "conduit",
-          "tool_calls": 6439
+          "tool_calls": 6864
         },
         {
           "org_id": "YChmIFPGt8ggJ29ie5xmz",
           "org_name": "Greater Nashua Technology Consulting LLC",
           "plan": "conduit",
-          "tool_calls": 6191
+          "tool_calls": 6435
+        },
+        {
+          "org_id": "PyQLP-fV8im2dhxxhCD11",
+          "org_name": "Vantage Networks",
+          "plan": "conduit",
+          "tool_calls": 6307
         },
         {
           "org_id": "2CUVn41F2g3RaeitES_sb",
           "org_name": "My Computer Guy",
           "plan": "conduit",
-          "tool_calls": 3260
+          "tool_calls": 3267
         },
         {
           "org_id": "9mJQHHiizcrKLkWpG83Dc",
           "org_name": "Ysleta del Sur Pueblo",
           "plan": "conduit",
-          "tool_calls": 2816
+          "tool_calls": 2851
         },
         {
           "org_id": "BUO6xWbsbaD8qpXqmKvH9",
           "org_name": "West Computers",
           "plan": "conduit",
-          "tool_calls": 2618
+          "tool_calls": 2649
         },
         {
           "org_id": "J8YpRPu4LpXltJroWvaRY",
           "org_name": "BlueCastle IT Solutions",
           "plan": "conduit",
-          "tool_calls": 2287
-        },
-        {
-          "org_id": "VbdKMteExjE-z3dID8TXL",
-          "org_name": "KNG",
-          "plan": "conduit",
-          "tool_calls": 2185
+          "tool_calls": 2288
         },
         {
           "org_id": "8VqA07x5ZR5g8r2zBWmdV",
           "org_name": "Upstate Services Group",
           "plan": "conduit",
-          "tool_calls": 1980
+          "tool_calls": 2089
+        },
+        {
+          "org_id": "VbdKMteExjE-z3dID8TXL",
+          "org_name": "KNG",
+          "plan": "conduit",
+          "tool_calls": 1732
         },
         {
           "org_id": "MXt1qVh7VpVIP2LZ0KuI8",
           "org_name": "WilroffReitsma BV",
           "plan": "conduit",
-          "tool_calls": 1695
+          "tool_calls": 1708
         },
         {
           "org_id": "8A-M8ENism3za8vVTE6un",
           "org_name": "Nwaj Tech",
           "plan": "conduit",
-          "tool_calls": 1602
+          "tool_calls": 1593
         },
         {
           "org_id": "03GVnMz-N3YcKgqJjfVtj",
@@ -175,55 +175,55 @@
           "org_id": "Wil0bCm2zX8JZoXlTGQ3R",
           "org_name": "IS Systems",
           "plan": "conduit",
-          "tool_calls": 1324
-        },
-        {
-          "org_id": "O2Kpbhf6ttJaDGK3nRdlA",
-          "org_name": "PCSOFT",
-          "plan": "conduit",
-          "tool_calls": 1088
-        },
-        {
-          "org_id": "reJKd3lRjXe0bhswYAdSe",
-          "org_name": "myCRE",
-          "plan": "trial",
-          "tool_calls": 1059
+          "tool_calls": 1494
         },
         {
           "org_id": "i6mF8EGo54uS5zPEi8bl6",
           "org_name": "Ghost Pepper",
           "plan": "conduit",
-          "tool_calls": 990
+          "tool_calls": 1073
         },
         {
-          "org_id": "miRsPJikLLFf-pg8IxNNw",
-          "org_name": "ImpactTek",
+          "org_id": "O2Kpbhf6ttJaDGK3nRdlA",
+          "org_name": "PCSOFT",
           "plan": "conduit",
-          "tool_calls": 920
+          "tool_calls": 1065
+        },
+        {
+          "org_id": "reJKd3lRjXe0bhswYAdSe",
+          "org_name": "myCRE",
+          "plan": "trial",
+          "tool_calls": 1055
         },
         {
           "org_id": "zh3bF73lROnWkrOl76M8U",
           "org_name": "TTechT-Autotask",
           "plan": "conduit",
-          "tool_calls": 895
+          "tool_calls": 960
         },
         {
-          "org_id": "yHCamoNhLbqgCxhpopqjQ",
-          "org_name": "Rival MSP",
+          "org_id": "miRsPJikLLFf-pg8IxNNw",
+          "org_name": "ImpactTek",
           "plan": "conduit",
-          "tool_calls": 589
+          "tool_calls": 918
         },
         {
           "org_id": "fS5ChE08ZGMTpeN7PzyrR",
           "org_name": "ITCSNY",
           "plan": "conduit",
-          "tool_calls": 578
+          "tool_calls": 875
+        },
+        {
+          "org_id": "yHCamoNhLbqgCxhpopqjQ",
+          "org_name": "Rival MSP",
+          "plan": "conduit",
+          "tool_calls": 606
         },
         {
           "org_id": "RDnoYUOk4LY2hymzKZAVG",
           "org_name": "MMIT Business Solutions Group",
           "plan": "conduit",
-          "tool_calls": 526
+          "tool_calls": 521
         },
         {
           "org_id": "hH84KN-K2WTHfNbleqt7r",
@@ -232,40 +232,34 @@
           "tool_calls": 509
         },
         {
-          "org_id": "xReRcP6Gu7vx5rZLGZep3",
-          "org_name": "Wanbound BV",
-          "plan": "conduit",
-          "tool_calls": 436
-        },
-        {
           "org_id": "1VdqIC11USyIHeTQkqCyQ",
           "org_name": "The Network Gurus",
           "plan": "conduit",
-          "tool_calls": 382
-        },
-        {
-          "org_id": "qDQxpuLT9Rd763hXFAjpe",
-          "org_name": "Infinity Investments",
-          "plan": "conduit",
-          "tool_calls": 290
+          "tool_calls": 444
         },
         {
           "org_id": "nuY4ycS8anTaeUqXQzY0c",
           "org_name": "Your IT",
           "plan": "pro",
-          "tool_calls": 280
+          "tool_calls": 287
         },
         {
           "org_id": "5ES05YdwJ-XwOIxi5n9Ed",
           "org_name": "CloudPoint",
           "plan": "conduit",
-          "tool_calls": 235
+          "tool_calls": 285
         },
         {
           "org_id": "LjgaAWW8Jp-9-YBPWMkVk",
           "org_name": "Connextek Inc",
           "plan": "conduit",
-          "tool_calls": 232
+          "tool_calls": 241
+        },
+        {
+          "org_id": "qDQxpuLT9Rd763hXFAjpe",
+          "org_name": "Infinity Investments",
+          "plan": "conduit",
+          "tool_calls": 227
         },
         {
           "org_id": "ils-AXqW_PdfUDKZ8fOh-",
@@ -274,16 +268,22 @@
           "tool_calls": 185
         },
         {
+          "org_id": "xReRcP6Gu7vx5rZLGZep3",
+          "org_name": "Wanbound BV",
+          "plan": "conduit",
+          "tool_calls": 176
+        },
+        {
           "org_id": "8THYBXmQxWs1vLheWmF3f",
           "org_name": "GreyFalcon MSP",
           "plan": "conduit",
-          "tool_calls": 176
+          "tool_calls": 137
         },
         {
           "org_id": "oK9yLl14iKsG1ldv4LXqQ",
           "org_name": "Delivery",
           "plan": "free",
-          "tool_calls": 92
+          "tool_calls": 83
         },
         {
           "org_id": "vcEWg69s-9ZH289RL421a",
@@ -292,10 +292,10 @@
           "tool_calls": 62
         },
         {
-          "org_id": "z6e6Cmu6AOuiZ2A7e6j19",
-          "org_name": "Axon Consulting Services, LLC",
+          "org_id": "iJa_LLSAlzcAVJeb4iWvy",
+          "org_name": "Digident AS",
           "plan": "conduit",
-          "tool_calls": 40
+          "tool_calls": 61
         },
         {
           "org_id": "EqotxRKQpc1iS5zeIs8J7",
@@ -306,11 +306,6 @@
       ]
     },
     "credit_burn_rate": [
-      {
-        "credits": 13,
-        "day": "2026-11-03",
-        "plan": "conduit"
-      },
       {
         "credits": 57,
         "day": "2026-11-04",
@@ -385,12 +380,17 @@
         "credits": 18,
         "day": "2026-12-02",
         "plan": "conduit"
+      },
+      {
+        "credits": 8,
+        "day": "2026-12-03",
+        "plan": "conduit"
       }
     ],
-    "generated_at": "2026-12-03T14:18:46.528Z",
+    "generated_at": "2026-12-04T14:13:57.708Z",
     "growth": {
-      "activeOrgs": 55,
-      "asOf": "2026-12-03T14:18:46.515Z",
+      "activeOrgs": 56,
+      "asOf": "2026-12-04T14:13:57.693Z",
       "definitions": {
         "activeOrgs": "Active org: at least one real tool call in request_log in the 30 days before the date (tool_name is set and is not MCP handshake/discovery noise such as initialize, tools/list, or ping; vendor_slug is not _unified or _gateway; failed calls count). Excludes deleted, demo, and synthetic organizations, and organizations created after the as-of date.",
         "payingOrgs": "Paying org: a live, non-zero Stripe subscription, using local subscriptions with status active, past_due, or unpaid, excluding grace: placeholders. There is no amount column locally, so $0 subscriptions can't be excluded. Excludes deleted, demo, and synthetic organizations, and organizations created after the as-of date.",
@@ -463,15 +463,15 @@
       }
     ],
     "performance": {
-      "error_rate_4xx_plus_pct": 0.2,
-      "error_rate_5xx_pct": 0.04,
+      "error_rate_4xx_plus_pct": 0.22,
+      "error_rate_5xx_pct": 0.06,
       "latency_ms": {
-        "p50": 506,
-        "p95": 2782,
-        "p99": 5282
+        "p50": 500,
+        "p95": 2757,
+        "p99": 5309
       },
-      "requests": 135291,
-      "throughput_per_min": 93.95,
+      "requests": 121960,
+      "throughput_per_min": 84.69,
       "window_hours": 24
     },
     "plan_distribution": [
@@ -498,102 +498,102 @@
     ],
     "top_tools": [
       {
-        "call_count": 680452,
+        "call_count": 696088,
         "tool_name": "autotask_raw_request",
         "vendor_slug": "autotask"
       },
       {
-        "call_count": 481429,
+        "call_count": 482667,
         "tool_name": "autotask_get_ticket_details",
         "vendor_slug": "autotask"
       },
       {
-        "call_count": 399501,
+        "call_count": 406639,
         "tool_name": "autotask_search_service_call_tickets",
         "vendor_slug": "autotask"
       },
       {
-        "call_count": 398014,
+        "call_count": 404923,
         "tool_name": "autotask_get_service_call",
         "vendor_slug": "autotask"
       },
       {
-        "call_count": 290371,
+        "call_count": 294818,
         "tool_name": "autotask_search_service_call_ticket_resources",
         "vendor_slug": "autotask"
       },
       {
-        "call_count": 49001,
+        "call_count": 48138,
         "tool_name": "search_flexible_assets",
         "vendor_slug": "itglue"
       },
       {
-        "call_count": 48700,
+        "call_count": 48126,
         "tool_name": "autotask_search_tickets",
         "vendor_slug": "autotask"
       },
       {
-        "call_count": 45426,
+        "call_count": 45096,
         "tool_name": "autotask_get_field_info",
         "vendor_slug": "autotask"
       },
       {
-        "call_count": 32296,
+        "call_count": 34292,
         "tool_name": "datto_get_device_audit",
         "vendor_slug": "datto-rmm"
       },
       {
-        "call_count": 24627,
+        "call_count": 25422,
         "tool_name": "avanan_query_events",
         "vendor_slug": "avanan-legacy"
       },
       {
-        "call_count": 22286,
-        "tool_name": "search_alerts",
-        "vendor_slug": "sentinelone"
-      },
-      {
-        "call_count": 22256,
+        "call_count": 23204,
         "tool_name": "halopsa_tickets_get",
         "vendor_slug": "halopsa"
       },
       {
-        "call_count": 22023,
+        "call_count": 23066,
+        "tool_name": "search_alerts",
+        "vendor_slug": "sentinelone"
+      },
+      {
+        "call_count": 21458,
         "tool_name": "cw_get_ticket_notes",
         "vendor_slug": "connectwise-psa"
       },
       {
-        "call_count": 19141,
+        "call_count": 19333,
         "tool_name": "cw_search_tickets",
         "vendor_slug": "connectwise-psa"
       },
       {
-        "call_count": 11887,
+        "call_count": 12304,
         "tool_name": "datto_list_alerts",
         "vendor_slug": "datto-rmm"
       },
       {
-        "call_count": 11210,
+        "call_count": 11370,
         "tool_name": "autotask_search_ticket_notes",
         "vendor_slug": "autotask"
       },
       {
-        "call_count": 8717,
-        "tool_name": "autotask_search_invoices",
-        "vendor_slug": "autotask"
-      },
-      {
-        "call_count": 8676,
+        "call_count": 8854,
         "tool_name": "autotask_search_time_entries",
         "vendor_slug": "autotask"
       },
       {
-        "call_count": 7173,
+        "call_count": 8713,
+        "tool_name": "autotask_search_invoices",
+        "vendor_slug": "autotask"
+      },
+      {
+        "call_count": 7110,
         "tool_name": "autotask_search_service_calls",
         "vendor_slug": "autotask"
       },
       {
-        "call_count": 5459,
+        "call_count": 5516,
         "tool_name": "cw_update_ticket",
         "vendor_slug": "connectwise-psa"
       }
