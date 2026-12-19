@@ -134,11 +134,13 @@ def fmt_change(delta: int) -> str:
     return f"+{delta}" if delta > 0 else str(delta)
 
 
-def new_org_count(new_orgs: list, internal_org_ids: set[str] | None = None) -> int:
+def new_org_count(new_orgs: list, internal_org_ids: set[str] | None = None) -> int | None:
     orgs = new_orgs or []
     if orgs and isinstance(orgs[0], dict) and "signups" in orgs[0]:
         if internal_org_ids is None:
             internal_org_ids = get_internal_org_ids()
+        if not any(isinstance(item, dict) and (item.get("org_id") or item.get("id")) for item in orgs):
+            return None
         return sum(
             int(item.get("signups") or 0)
             for item in orgs
@@ -146,11 +148,7 @@ def new_org_count(new_orgs: list, internal_org_ids: set[str] | None = None) -> i
         )
     if internal_org_ids is None:
         internal_org_ids = get_internal_org_ids()
-    return sum(
-        1
-        for org in orgs
-        if isinstance(org, dict) and not is_internal_org(org, internal_org_ids)
-    )
+    return sum(1 for org in orgs if isinstance(org, dict) and not is_internal_org(org, internal_org_ids))
 
 
 def product_blocks(
@@ -182,14 +180,9 @@ def product_blocks(
     growth = curr.get("growth") or {}
     paying_count = int(growth.get("payingOrgs") or 0)
     reseller_count = int(growth.get("resellerOrgs") or 0)
-    trial_distribution = next(
-        (entry for entry in curr.get("plan_distribution") or [] if entry.get("plan") == "trial"),
-        None,
-    )
-    if trial_distribution is not None:
-        trial_count = int(trial_distribution.get("count") or 0)
-    else:
-        trial_count = sum(1 for org in orgs if org.get("plan") == "trial")
+    trial_count = sum(1 for org in orgs if org.get("plan") == "trial")
+    new_orgs = curr.get("new_orgs_recent") or curr.get("new_orgs") or []
+    new_org_count_value = new_org_count(new_orgs, internal_org_ids)
 
     blocks = [
         {"type": "divider"},
@@ -215,7 +208,9 @@ def product_blocks(
                     "type": "mrkdwn",
                     "text": (
                         f"*New orgs (14d)*\n"
-                        f"{fmt_int(new_org_count(curr.get('new_orgs_recent') or curr.get('new_orgs') or [], internal_org_ids))}"
+                        f"{fmt_int(new_org_count_value)}"
+                        if new_org_count_value is not None
+                        else "Customer-only new orgs count unavailable: internal signups cannot be excluded from day-bucket data"
                     ),
                 },
             ],
@@ -375,7 +370,7 @@ def build_digest(
 
     context_text = (
         f"<{PRODUCTS[0]['base']}/admin/dashboard|Conduit dashboard> · adoption-watcher · "
-        "Excludes WYRE internal and test orgs"
+        "Excludes WYRE internal and test orgs; server-side top vendor aggregates may include internal traffic"
     )
     blocks.append(
         {

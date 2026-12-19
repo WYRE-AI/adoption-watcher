@@ -78,12 +78,19 @@ class DigestTests(unittest.TestCase):
         self.assertIn("2", fields[1]["text"])
         self.assertIn("(0)", fields[1]["text"])
 
-    def test_trials_come_from_plan_distribution(self):
+    def test_trials_exclude_internal_organizations(self):
         metrics = {
-            "active_orgs": {"count": 1, "orgs": [{"org_id": "ORG-CUSTOMER-1", "org_name": "Acme Synthetic", "plan": "conduit", "tool_calls": 1}]},
-            "plan_distribution": [{"plan": "trial", "count": 2}],
+            "active_orgs": {
+                "count": 3,
+                "orgs": [
+                    {"org_id": report.DEFAULT_INTERNAL_ORG_ID, "org_name": "WYRE Technology", "plan": "trial", "tool_calls": 99},
+                    {"org_id": "ORG-CUSTOMER-1", "org_name": "Acme Synthetic", "plan": "trial", "tool_calls": 1},
+                    {"org_id": "ORG-CUSTOMER-2", "org_name": "Northwind Synthetic", "plan": "trial", "tool_calls": 2},
+                ],
+            },
+            "plan_distribution": [{"plan": "trial", "count": 3}],
         }
-        blocks = report.product_blocks(report.PRODUCTS[0], metrics)
+        blocks = report.product_blocks(report.PRODUCTS[0], metrics, internal_org_ids={report.DEFAULT_INTERNAL_ORG_ID})
         fields = blocks[3]["fields"]
         self.assertIn("2", fields[2]["text"])
 
@@ -105,6 +112,12 @@ class DigestTests(unittest.TestCase):
             contexts[1]["elements"][0]["text"],
         )
         self.assertIn("Excludes WYRE internal and test orgs", contexts[1]["elements"][0]["text"])
+        self.assertIn("server-side top vendor aggregates may include internal traffic", contexts[1]["elements"][0]["text"])
+
+    def test_new_orgs_day_buckets_without_org_fields_are_unavailable(self):
+        blocks = report.product_blocks(report.PRODUCTS[0], {"new_orgs": [{"day": "2026-10-30", "signups": 1}]})
+        fields = blocks[2]["fields"]
+        self.assertIn("Customer-only new orgs count unavailable", fields[2]["text"])
 
 
     def test_test_orgs_are_excluded_by_id_and_owner_domain(self):
